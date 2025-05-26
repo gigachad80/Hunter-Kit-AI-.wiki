@@ -75,7 +75,7 @@ tool_descriptions = {
 }
 ```
 
-## Finalising Everything. 
+## Step 4 : Finalising Everything. 
 
 ### 1.  After completing the previous steps, you should now see the following three files in your project directory:
 - config.py: The newly generated configuration file.
