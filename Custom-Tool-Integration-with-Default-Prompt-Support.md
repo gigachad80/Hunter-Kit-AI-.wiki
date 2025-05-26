@@ -75,17 +75,30 @@ tool_descriptions = {
 }
 ```
 
+- Save/ Commit all changes 
 ## Step 4 : Finalising Everything. 
 
-### 1.  After completing the previous steps, you should now see the following three files in your project directory:
+### 1. Now run the config generator.py 
+
+```
+python3 config generator.py
+```
+OR
+
+```
+python config generator.py
+```
+
+
+### 2.  After completing the previous steps, you should now see the following three files in your project directory:
 - config.py: The newly generated configuration file.
 - config_generator.py: The script responsible for generating the new config.py
 - config-backup.py: The original config.py, saved as a backup in case something went wrong.
 
-### 2. Now that the new config.py is confirmed to be working:
+### 3. Now that the new config.py is confirmed to be working:
 - You can safely delete config-backup.py
 
-### 3. Finally:
+### 4. Finally:
 - Save and commit all the changes
 
 - ✅ You are now all set to use your custom-integrated tool with the default prompt in your workflow!
