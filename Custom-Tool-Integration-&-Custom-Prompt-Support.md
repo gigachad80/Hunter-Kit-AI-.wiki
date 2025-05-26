@@ -36,6 +36,41 @@ Alternatively, if there is no usage section in the repository:
 ```
 - Again, ensure the tool is placed in alphabetical order within its category list.
 
+## Step 3 : ( Editing Config Generator.py ) 
 
+### 1. Backup the original configuration:
+- Rename config.py to config-backup.py.
+- This is important because config_generator.py will generate a new config.py. If anything goes wrong during the process, the backup can be used to restore the original configuration.
+
+### 2. Add the tool to the tool_descriptions section:
+- Go to line 4 in config_generator.py to locate the tool_descriptions dictionary.
+- Add your tool and its description in the following format:
+- Example ( before ) : 
+
+```
+tool_descriptions = {
+    'subfinder': 'subdomain enumeration',
+    'naabu': 'port scanning',
+    'tool-name': 'description',
+}
+```
+- Example ( After ) : 
+
+```
+tool_descriptions = {
+    'subfinder': 'subdomain enumeration',
+    'naabu': 'port scanning',
+    'tlsx': 'fast and configurable TLS grabber focused on TLS-based data collection.',
+}
+```
+
+- ✅ Note:
+- Keep the description as short and concise as possible.
+- Ensure that each entry ends with a comma, except the last one in the dictionary.
+- If the script throws a syntax error, it could be due to a trailing comma after the last item. For example:
+```
+'xsstrike': 'XSS testing'
+}
+```
 
 
