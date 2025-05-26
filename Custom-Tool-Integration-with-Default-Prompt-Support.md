@@ -35,6 +35,7 @@ Alternatively, if there is no usage section in the repository:
 "Reconnaissance": ["subfinder", "amass", "dnsx", "shuffledns", "puredns", "tlsx"]
 ```
 - Again, ensure the tool is placed in alphabetical order within its category list.
+- Commit / Save  the changes . 
 
 ## Step 3 : ( Editing Config Generator.py ) 
 
@@ -63,6 +64,7 @@ tool_descriptions = {
     'tlsx': 'fast and configurable TLS grabber focused on TLS-based data collection.',
 }
 ```
+- Commit / Save  the changes . 
 
 - ✅ Note:
 - Keep the description as short and concise as possible.
@@ -73,4 +75,23 @@ tool_descriptions = {
 }
 ```
 
+## Finalising Everything. 
+
+### 1.  After completing the previous steps, you should now see the following three files in your project directory:
+- config.py: The newly generated configuration file.
+- config_generator.py: The script responsible for generating the new config.py
+- config-backup.py: The original config.py, saved as a backup in case something went wrong.
+
+### 2. Now that the new config.py is confirmed to be working:
+- You can safely delete config-backup.py
+
+### 3. Finally:
+- Save and commit all the changes
+
+- ✅ You are now all set to use your custom-integrated tool with the default prompt in your workflow!
+- Config.py : Newly created config.py 
+- config generator.py : File which creates config.py
+- config-backup.py : The previous config.py which we created as backup . 
+- Now , since we have new config =.py , delete the config-backup.py. 
+- Save / Commit the changes and you are all set to use your own integrated custom tool with default prompt. 
 
